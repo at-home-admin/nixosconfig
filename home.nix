@@ -204,6 +204,7 @@ in
       cargo
       rustfmt
       rust-analyzer
+      nfs-utils
     ])
 
     ++
