@@ -23,7 +23,7 @@
   boot.loader.efi.canTouchEfiVariables = true;
   boot.loader.efi.efiSysMountPoint = "/boot";
   boot.kernelPackages = pkgs.linuxPackages_latest;
-  boot.initrd.systemd.tpm2.enable = false;
+
   security.tpm2.enable = false;
   networking.hostName = "EXILE"; # Define your hostname.
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
@@ -44,7 +44,7 @@
 
   boot.initrd.kernelModules = [ ];
   systemd.services."NetworkManager-wait-online".enable = false;
-
+  boot.initrd.systemd.tpm2.enable = false;
   systemd.units."dev-ttyS1.device".text = "";
   systemd.units."sys-devices-platform-serial8250.0-tty-ttyS1.device".text = "";
   # Set Boot parameters to stop overwriting on Login Screen
@@ -92,7 +92,6 @@
     KERNEL=="tpm0", ENV{SYSTEMD_READY}="0"
     KERNEL=="tpmrm0", ENV{SYSTEMD_READY}="0"
   '';
-  boot.initrd.systemd.enable = true;
   # Enable the X11 windowing system.
   #  services.xserver.enable = true;
   # Enable PostgreSQL service at startup
