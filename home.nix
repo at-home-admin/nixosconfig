@@ -205,6 +205,7 @@ in
       rustfmt
       rust-analyzer
       nfs-utils
+      caddy
     ])
 
     ++
