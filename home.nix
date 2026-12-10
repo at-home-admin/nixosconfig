@@ -206,6 +206,7 @@ in
       rust-analyzer
       nfs-utils
       caddy
+      zathura
     ])
 
     ++
@@ -232,6 +233,7 @@ in
   };
   # Install Cursor Theme
   home.pointerCursor = {
+    enable = true;
     gtk.enable = true;
     x11.enable = true;
     package = pkgs.rose-pine-hyprcursor;
