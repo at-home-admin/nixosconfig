@@ -207,6 +207,7 @@ in
       nfs-utils
       caddy
       zathura
+      nix-search-tv
     ])
 
     ++
