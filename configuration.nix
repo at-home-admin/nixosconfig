@@ -246,6 +246,7 @@
     hyprpolkitagent
     zlib
     ov
+    wireguard-tools
   ];
 
   # Install and enable FiraCode Font

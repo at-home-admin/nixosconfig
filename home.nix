@@ -208,6 +208,7 @@ in
       caddy
       zathura
       nix-search-tv
+      presenterm
     ])
 
     ++
