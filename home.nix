@@ -117,6 +117,7 @@ in
     export XDG_CACHE_HOME="$HOME/.cache"
     export PATH="/home/bfoster/.local/bin:$PATH"
     export PATH="/home/bfoster/.cargo/bin:$PATH"
+    eval "$(atuin init zsh --disable-up-arrow)"
   '';
   # The home.packages option allows you to install Nix packages into your
   # environment.
