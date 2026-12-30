@@ -89,8 +89,8 @@ in
     flags = [ "--disable-up-arrow" ];
     settings = {
       auto_sync = false;
-      #sync_frequency = "5m";
-      #sync_address = "https://api.atuin.sh";
+      sync_frequency = "5m";
+      sync_address = "https://at.athomeadmin.net";
       search_mode = "fuzzy";
     };
   };
